@@ -1,0 +1,5 @@
+langgraph>=0.2.56
+langchain-core>=0.3.18
+langchain-openai>=0.2.9
+python-dotenv>=1.0.1
+
